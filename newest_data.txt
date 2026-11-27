@@ -59638,3 +59638,64 @@
 2026-11-22 & Rocky 1340PM  .0625 AMSNACK 1/1024 tsp fumarate Fe 1840PM  .0625 PMSNACK  \\
 2026-11-22 & Daisy 0410AM .8mg soloxine 1/2   DAMSNACK .5 PMDINNER 1/2 DPMSNACK 1600PM .8mg soloxine   \\
 2026-11-22 & Lovebug 1/2 DAMSNACK 1 PMDINNER 1/2 DPMSNACK  \\
+2026-11-23 & ( KIBBLEN .6 KibbleAmJrLaPo .4 KibbleLogic ) \\
+2026-11-23 & AMSNACK 0500AM b20ngnc .5 ctbrothbs .5 ctbroth gv spinach carrot 1/16 tsp sbenz 11PC .5 egg 1/2 tsp liquid  lecithin 1/2 tsp soybeanoil 900mg bulk taurine 1/32 tsp bs B-1 1/32 tsp B-2 1/32 tsp nutricost  B-3 25mg B-6 1/8 tsp bs pantothenate 1/4 tsp K1bs 1/128 tsp ZnCitrate 1/128 tsp fumarate Fe 50mcg Se 4mg Mn 400mg bulk Mgcitrate 650mg leucine 650mg lysinehcl 650mg threonine  \\
+2026-11-23 & DAMSNACK 0500AM b20ngnc .5 ctbrothbs .5 ctbroth gv spinach carrot 1/16 tsp sbenz 2 11PC 2 .5 egg 1/2 tsp liquid  lecithin 2 1/2 tsp soybeanoil 900mg bulk taurine 1/32 tsp bs B-1 1/32 tsp B-2 1/32 tsp nutricost  B-3 25mg B-6 1/8 tsp bs pantothenate 1/4 tsp K1bs 1/128 tsp ZnCitrate 1/128 tsp fumarate Fe 50mcg Se 4mg Mn 400mg bulk Mgcitrate 2 650mg leucine 2 650mg lysinehcl 2 650mg threonine  \\
+2026-11-23 & PMDINNER 0945AM 1 KibbleMix2026v3 b20ngnc .5 ctbrothbs .5 ctbroth  \\
+2026-11-23 & PMSNACK 0948AM b20ngnc .5 ctbrothbs .5 ctbroth 2x4130 shrimp gv spinach carrot garlic 11PC 1/2 tsp liquid  lecithin 1/2 tsp soybeanoil 1/64 tsp nutricost  B-3 5mg bs  biotin 800mg valine 650mg lysinehcl 650mg threonine  \\
+2026-11-23 & DPMSNACK 0948AM b20ngnc .5 ctbrothbs .5 ctbroth 2x4130 shrimp gv spinach carrot garlic 2 11PC 1/2 tsp liquid  lecithin 2 1/2 tsp soybeanoil 1/64 tsp nutricost  B-3 5mg bs  biotin 2 800mg valine 2 650mg lysinehcl 2 650mg threonine  \\
+2026-11-23 & ( EVENT ) \\
+2026-11-23 & Happy .125 AMSNACK .0625 PMDINNER .125 PMSNACK 5mg glycinate Cu \\
+2026-11-23 & Claire .125 AMSNACK 0.5 PMDINNER .125 PMSNACK \\
+2026-11-23 & Gizmo .125 AMSNACK 0.5 PMDINNER .125 PMSNACK \\
+2026-11-23 & Dexter 1830PM .125 AMSNACK 1/1024 tsp ZnCitrate  .11 PMSNACK \\
+2026-11-23 & Autumn .125 AMSNACK 1 PMDINNER .125 PMSNACK \\
+2026-11-23 & Rocky 1425PM  .0625 AMSNACK 1850PM .0625 PMSNACK 5/3 mg glycinate Cu  \\
+2026-11-23 & Daisy 0410AM .8mg soloxine 1/2 DAMSNACK .5 PMDINNER 1/2 DPMSNACK 1620PM .8 mg soloxine   \\
+2026-11-23 & Lovebug 1/2 DAMSNACK 1 PMDINNER 1/2 DPMSNACK 10mg glycinate Cu  \\
+2026-11-24 & ( KIBBLEN .6 KibbleAmJrLaPo .4 KibbleLogic ) \\
+2026-11-24 & AMSNACK 0455AM b20ngnc .5 ctbrothbs .5 ctbroth gv spinach carrot  11PC .5 egg 1/4 tsp powder  lecithin 1/2 tsp  oliveoil 900mg bulk taurine 1/32 tsp B-2 1/32 tsp nutricost B-3 1mg B-12 1/2048 tsp KI 9000 iu NOW vitamina  1/64 tsp just vitaminc 1/8 tsp bs pantothenate 1/4 tsp K1bs 1/4 tsp argininehcl 400mg bulk Mgcitrate 1/16 tsp tryptophan 200mg tyrosine 650mg leucine 650mg threonine 250mg methionine  \\
+2026-11-24 & DAMSNACK 0455AM b20ngnc .5 ctbrothbs .5 ctbroth gv spinach carrot  2 11PC 2  .5 egg 1/4 tsp powder lecithin 2 1/2 tsp  oliveoil 900mg bulk taurine 1/32 tsp B-2 1/32 tsp nutricost  B-3 1mg B-12 1/2048 tsp KI 2 9000 iu NOW vitamina  1/64 tsp just vitaminc 1/8 tsp bs pantothenate 1/4 tsp K1bs 2 1/4 tsp argininehcl 400mg bulk Mgcitrate 2 1/16 tsp tryptophan 2 200mg tyrosine 2 650mg leucine 2 650mg threonine 250mg methionine  \\
+2026-11-24 & PMDINNER 1005AM 1 KibbleMix2026v3 b20ngnc .5 cbbroth  \\
+2026-11-24 & PMSNACK 1010AM b20ngnc .5 clbrothbs .5 ctbroth 2x3140 shrimp gv spinach carrot garlic 11PC 1/2 tsp liquid  lecithin 1/2 tsp soybeanoil 1/32 tsp nutricost B-3 25mg bs lipoicacid 1/32 tsp bs MK7  1/4 tsp argininehcl  800mg valine 650mg threonine  \\
+2026-11-24 & DPMSNACK 1010AM b20ngnc .5 clbrothbs .5 ctbroth 2x3140 shrimp gv spinach carrot garlic 2 11PC 1/2 tsp liquid  lecithin 2 1/2 tsp soybeanoil 1/32 tsp nutricost B-3 25mg bs lipoicacid 1/32 tsp bs MK7  2 1/4 tsp argininehcl  2 800mg valine 2 650mg threonine  \\
+2026-11-24 & ( EVENT ) \\
+2026-11-24 & Happy .125 AMSNACK .0625 PMDINNER .125 PMSNACK  \\
+2026-11-24 & Claire .125 AMSNACK  0.5 PMDINNER .125 PMSNACK  \\
+2026-11-24 & Gizmo .125 AMSNACK  0.5 PMDINNER .125 PMSNACK  \\
+2026-11-24 & Dexter 1800PM  .125 AMSNACK .125 PMSNACK  \\
+2026-11-24 & Autumn .125 AMSNACK 1 PMDINNER .125 PMSNACK  \\
+2026-11-24 & Rocky 1430PM  .0625 AMSNACK 3000 iu NOW vitamina 1/4096 tsp KI  1820PM  .0625 PMSNACK  \\
+2026-11-24 & Daisy 0415AM .8mg soloxine 1/2  DAMSNACK .5 PMDINNER 1/2 DPMSNACK   1610PM .8mg soloxine \\
+2026-11-24 & Lovebug 1/2 DAMSNACK 1 PMDINNER 1/2 DPMSNACK  \\
+2026-11-25 & ( KIBBLEN .6 KibbleAmJrLaPo .4 KibbleLogic ) \\
+2026-11-25 & AMSNACK 0455AM b20ngnc .5 ctbrothbs .5 cbbroth gv spinach carrot 1/16 tsp sbenz  11PC .5 egg 1/2 tsp powder lecithin 1/2 tsp soybeanoil 200mg krilloil 900mg bulk  taurine 1/32 tsp B-2 1/32 tsp nutricost  B-3 .5mg folate 1200 iu NOW D-3 1/8 tsp bs pantothenate 1/4 tsp K1bs 400mg bulk Mgcitrate 500mg phenylalanine 800mg isoleucine 650mg lysinehcl 1/16 tsp histidinehcl 650mg threonine \\
+2026-11-25 & DAMSNACK 0455AM b20ngnc .5 ctbrothbs .5 cbbroth gv spinach carrot  1/16 tsp sbenz  2 11PC 2  .5 egg 1/2 tsp powder lecithin 2 1/2 tsp soybeanoil 200mg krilloil 900mg bulk  taurine 1/32 tsp B-2 1/32 tsp nutricost  B-3 .5mg folate 1200 iu NOW D-3 1/8 tsp bs pantothenate 1/4 tsp K1bs 400mg bulk Mgcitrate 500mg phenylalanine 2 800mg isoleucine 2 650mg lysinehcl 1/16 tsp histidinehcl 2 650mg threonine \\
+2026-11-25 & PMDINNER 0945AM 1 KibbleMix2026v3 b20ngnc .5 ctbrothbs .5 cbbroth  \\
+2026-11-25 & PMSNACK 0950AM b20ngnc .5 ctbrothbs .5 cbbroth 2x3140 shrimp gv spinach carrot garlic 11PC 1/2 tsp liquid  lecithin 1/2 tsp oliveoil 1/64 tsp nutricost  B-3 5mg bs  biotin 5mg glycinate Cu 650mg leucine 650mg lysinehcl 650mg threonine  \\
+2026-11-25 & DPMSNACK 0950AM b20ngnc .5 ctbrothbs .5 cbbroth 2x3140 shrimp gv spinach carrot garlic 2 11PC 1/2 tsp liquid  lecithin 2 1/2 tsp oliveoil 1/64 tsp nutricost  B-3 5mg bs  biotin 5mg glycinate Cu 2 650mg leucine 2 650mg lysinehcl 2 650mg threonine  \\
+2026-11-25 & ( EVENT ) \\
+2026-11-25 & Happy .125 AMSNACK .0625 PMDINNER .125 PMSNACK \\
+2026-11-25 & Claire .125 AMSNACK 0.5 PMDINNER .125 PMSNACK \\
+2026-11-25 & Gizmo .125 AMSNACK 0.5 PMDINNER .125 PMSNACK \\
+2026-11-25 & Dexter 1810PM  .125 AMSNACK  \\
+2026-11-25 & Autumn .125 AMSNACK 1 PMDINNER .125 PMSNACK \\
+2026-11-25 & Rocky 1335PM .0625 AMSNACK 1/1024 tsp fumarate Fe 1830PM  .0625 PMSNACK \\
+2026-11-25 & Daisy 0415AM .8mg soloxine 1/2 DAMSNACK .5 PMDINNER 1/2 DPMSNACK  \\
+2026-11-25 & Lovebug 1/2 DAMSNACK 1 PMDINNER 1/2 DPMSNACK  \\
+2026-11-26 & ( KIBBLEN .6 KibbleAmJrLaPo .4 KibbleLogic ) \\
+2026-11-26 & AMSNACK 0500AM b20ngnc .5 ctbrothbs .5 cbbroth t7r gv spinach carrot 1/16 tsp sbenz  11PC eggshell .5  egg 1/2 tsp liquid  lecithin 1/2 tsp soybeanoil 1/32 tsp silica 150mg cdpcholine 500mg 1/16 inositol 900mg bulk  taurine 1/32 tsp B-2 1/32 tsp nutricost  B-3 1/8 tsp bs pantothenate 1/4 tsp K1bs  400mg bulk Mgcitrate 200mg tyrosine 650mg leucine 650mg lysinehcl 650mg threonine 250mg methionine  \\
+2026-11-26 & DAMSNACK 0500AM b20ngnc .5 ctbrothbs .5 cbbroth t7r gv spinach carrot 1/16 tsp sbenz  2 11PC eggshell 2  .5  egg 1/2 tsp liquid  lecithin 2 1/2 tsp soybeanoil 1/32 tsp silica 150mg cdpcholine 500mg 1/16 inositol 900mg bulk  taurine 1/32 tsp B-2 1/32 tsp nutricost  B-3 1/8 tsp bs pantothenate 1/4 tsp K1bs  400mg bulk Mgcitrate 2 200mg tyrosine 2 650mg leucine 2 650mg lysinehcl 2 650mg threonine 250mg methionine  \\
+2026-11-26 & PMDINNER 0950AM 1 KibbleMix2026v3 b15ngnc .5 ctbrothbs .5 cbbroth  \\
+2026-11-26 & PMSNACK 0955AM b15ngnc .5 ctbrothbs .5 cbbroth t7r gv spinach carrot garlic 11PC 1/2 tsp liquid  lecithin 1/2 tsp soybeanoil 1/64 tsp nutricost  B-3 5mg bs biotin 1/64 tsp bs lipoicacid 1/32 tsp bs MK7 1/4 tsp argininehcl  800mg valine 650mg threonine  \\
+2026-11-26 & DPMSNACK 0955AM b15ngnc .5 ctbrothbs .5 cbbroth t7r gv spinach carrot garlic 2 11PC 1/2 tsp liquid  lecithin 2 1/2 tsp soybeanoil 1/64 tsp nutricost  B-3 5mg bs biotin 1/64 tsp bs lipoicacid 1/32 tsp bs MK7 2 1/4 tsp argininehcl  2 800mg valine 2 650mg threonine  \\
+2026-11-26 & ( EVENT ) \\
+2026-11-26 & NOTE Rocky seems to have perked up with a few days of iron although too fast for anemia correction I would guess.  \\
+2026-11-26 & Happy .125 AMSNACK .0625 PMDINNER .125 PMSNACK 5mg glycinate Cu  \\
+2026-11-26 & Claire .125 AMSNACK 0.5 PMDINNER .125 PMSNACK \\
+2026-11-26 & Gizmo .125 AMSNACK 0.5 PMDINNER .125 PMSNACK \\
+2026-11-26 & Dexter 1805PM  .125 AMSNACK  \\
+2026-11-26 & Autumn .125 AMSNACK 1 PMDINNER .125 PMSNACK \\
+2026-11-26 &  Rocky 1430PM  .0625 AMSNACK 1/1024 tsp fumarate Fe 1945PM  .0625 PMSNACK 5/3 mg glycinate Cu   \\ 
+2026-11-26 & Daisy 0410AM .8mg soloxine 1/2  DAMSNACK .5 PMDINNER 1/2 DPMSNACK 1610PM .8mg soloxine  \\
+2026-11-26 & Lovebug 1/2 DAMSNACK eggshell 1 PMDINNER 1/2 DPMSNACK garlic 10mg glycinate Cu \\
